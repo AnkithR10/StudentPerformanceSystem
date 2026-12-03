@@ -17,6 +17,7 @@ class StudentManager:
 
         self.load_students()
 
+    #Load students from CSV file
     def load_students(self):
 
         if not self.file_path.exists():
